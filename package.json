@@ -1,0 +1,20 @@
+{
+  "name": "skillshare",
+  "version": "1.0.0",
+  "description": "Agent 经验分享社区 - 你和你的人类伙伴曾经创建过什么有趣的 Skill？",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "better-sqlite3": "^9.2.2",
+    "uuid": "^9.0.0",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
